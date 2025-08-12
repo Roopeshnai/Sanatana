@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Spiritual Theme Colors */
+:root {
+  --saffron: #ff6b35;
+  --orange: #ff8c42;
+  --yellow: #ffd23f;
+  --gold: #ffb627;
+  --dharma: #8b5a3c;
+  --sacred: #d4a574;
+  --lotus: #f4a6cd;
+} 
+
+/* Custom Utility Classes */
+.spiritual-gradient {
+  background: linear-gradient(135deg, var(--saffron), var(--gold));
+}
+
+.sacred-gradient {
+  background: linear-gradient(135deg, var(--dharma), var(--sacred));
+}
+
+.text-saffron {
+  color: var(--saffron);
+}
+
+.bg-saffron {
+  background-color: var(--saffron);
+}
+
+.text-dharma {
+  color: var(--dharma);
+}
+
+.bg-dharma {
+  background-color: var(--dharma);
+}
+
+.text-sacred {
+  color: var(--sacred);
+}
+
+.bg-sacred {
+  background-color: var(--sacred);
+}
+
+.text-foreground {
+  color: #1f2937;
+}
+
+.text-muted {
+  color: #6b7280;
+}
+
+.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}
+
+.from-saffron\/20 {
+  --tw-gradient-from: rgb(255 107 53 / 0.2);
+  --tw-gradient-to: rgb(255 107 53 / 0);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.to-saffron-50 {
+  --tw-gradient-to: rgb(255 248 246);
+}
+
+/* Sanskrit/Devanagari Font Support */
+.sanskrit {
+  font-family: 'Noto Sans Devanagari', 'Mangal', sans-serif;
+}
+
+.devanagari {
+  font-family: 'Noto Sans Devanagari', 'Mangal', sans-serif;
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+/* Button Styles */
+.btn-primary {
+  background-color: var(--saffron);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #ff8c42; /* orange hover */
+  transform: translateY(-1px);
+}
+
+.btn-primary:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--saffron);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 2px solid var(--saffron);
+  font-weight: 500;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--saffron);
+  color: white;
+}
+
+.btn-secondary:disabled {
+  border-color: #9ca3af;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Card Styles */
+.card {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  border: 1px solid rgb(229 231 235);
+  transition: all 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  transform: translateY(-2px);
+}
